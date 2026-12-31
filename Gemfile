@@ -19,9 +19,9 @@ group :test do
 end
 
 group :lint do
-	gem 'rubocop', '~> 1.90.0'
+	gem 'rubocop', '~> 1.93.0'
 	gem 'rubocop-performance', '~> 1.27.0'
-	gem 'rubocop-rspec', '~> 3.10.0'
+	gem 'rubocop-rspec', '~> 3.12.0'
 end
 
 group :audit do
